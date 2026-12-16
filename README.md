@@ -1,4 +1,4 @@
-# Dosey — personal medicine & health routine manager
+# MediTrack — personal medicine & health routine manager
 
 A full‑stack MERN app: **React 18 + React Bootstrap + Recharts** on the front, **Node/Express + MongoDB (Mongoose)** on the back, with JWT authentication.
 
