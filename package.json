@@ -1,0 +1,17 @@
+{
+  "name": "dosey",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dosey - personal medicine and health routine manager (MERN + React Bootstrap)",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "cross-env NODE_ENV=production npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "9.0.1",
+    "cross-env": "7.0.3"
+  }
+}
